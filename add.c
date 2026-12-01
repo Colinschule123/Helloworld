@@ -15,7 +15,7 @@ int main(void) {
     printf("Der Wert von x+y ist: %d\n", sum);
     printf("Der Wert von x/y ist: %.2f\n", div);
     printf("Der Wert von x/y ist: %d\n", x/y);
-    printf("Der Wert von x%%7.y ist: %d\n", rem);
+    printf("Der Wert von x%%y %d\n", rem);
     
     return 0;
 }
